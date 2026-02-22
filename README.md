@@ -9,6 +9,12 @@ This script:
 - Writes a single ASS file with JP on top and ES on bottom.
 - Optionally renders a video with burned-in subtitles.
 
+## Example Output
+
+![Example 1](example_pic_1.png)
+
+![Example 2](example_pic_2.png)
+
 ## Files
 - `subcreation_v7_time_based.py` — main script
 - `Kimi_jp.srt` — example Japanese subtitles (raw)
