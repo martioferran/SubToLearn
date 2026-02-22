@@ -1,0 +1,20 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+.venv_align/
+
+# Outputs
+*.ass
+*.mkv
+*.mp4
+*.srt.bak
+alignment_cache.json
+
+# Synced/temporary files
+*_ffsubsync*.srt
+jp_ffsubsync_*.srt
+
+# OS
+.DS_Store
+Thumbs.db
